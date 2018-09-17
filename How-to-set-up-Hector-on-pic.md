@@ -1,6 +1,6 @@
 ## How to build hector on PIC  
 
-There might be multiple approaches to finish the job but below is the one worked for me. -- LY
+There might be multiple approaches to finish the job but below is the one worked for me. -- LY & KD
  
 ```sh
 # log onto PIC
@@ -16,7 +16,7 @@ $ git clone [hector_repository_url]
 # start building
 $ cd ./hector
 # switch branch if you want
-# $ git checkout dev_doeclim
+# $ git checkout dev_doeclim 
 $ make hector 
 
 # test run hector 
